@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-`define COUNT_START 1'b1 
+`define COUNT_START 1 
 `define do 262
 `define re 293
 `define mi 330
